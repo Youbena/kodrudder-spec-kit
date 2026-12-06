@@ -1,0 +1,37 @@
+schema_version: "1.0"
+extension:
+  id: "kodrudder"
+  name: "Kodrudder"
+  version: "0.1.0"
+  description: "Pull a reviewed Kodrudder spec into Spec Kit, get the next task with its criteria, and check the code against the spec."
+  author: "SMARTENA"
+  repository: "https://github.com/Youbena/kodrudder-spec-kit"
+  license: "MIT"
+  homepage: "https://kodrudder.com"
+requires:
+  speckit_version: ">=0.1.0"
+  tools:
+    - name: "node"
+      version: ">=20"
+provides:
+  commands:
+    - name: "speckit.kodrudder.pull"
+      file: "commands/pull.md"
+      description: "Write the Kodrudder spec of this project into .specify/ and specs/ (Spec Kit format)."
+    - name: "speckit.kodrudder.next"
+      file: "commands/next.md"
+      description: "Show the next ready task with its acceptance criteria and business rules."
+    - name: "speckit.kodrudder.check"
+      file: "commands/check.md"
+      description: "Compare the code in this repository with the Kodrudder spec and list blocking gaps."
+hooks:
+  after_implement:
+    command: "speckit.kodrudder.check"
+    optional: true
+    prompt: "Compare the implementation with the Kodrudder spec?"
+    description: "Lists rules and tasks the code contradicts or leaves missing."
+tags:
+  - "spec"
+  - "verification"
+  - "tasks"
+  - "drift"
