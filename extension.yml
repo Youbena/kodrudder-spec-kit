@@ -2,7 +2,7 @@ schema_version: "1.0"
 extension:
   id: "kodrudder"
   name: "Kodrudder"
-  version: "0.1.0"
+  version: "0.1.1"
   description: "Pull a reviewed Kodrudder spec into Spec Kit, get the next task with its criteria, and check the code against the spec."
   author: "SMARTENA"
   repository: "https://github.com/Youbena/kodrudder-spec-kit"

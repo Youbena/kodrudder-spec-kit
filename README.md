@@ -15,7 +15,7 @@ It also offers an optional `after_implement` hook that runs the check.
 ## Install
 
 ```bash
-specify extension add kodrudder --from https://github.com/Youbena/kodrudder-spec-kit/archive/refs/tags/v0.1.0.zip
+specify extension add kodrudder --from https://github.com/Youbena/kodrudder-spec-kit/archive/refs/tags/v0.1.1.zip
 ```
 
 Requirements: Node.js 20 or later, and a Kodrudder account. Sign in once with `npx kodrudder login` (a browser opens, you click "Allow"), or set `KODRUDDER_API_KEY` in CI. The command line is included in the Solo, Pro and Team plans.
